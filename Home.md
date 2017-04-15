@@ -22,7 +22,7 @@ Each level in json is separated by "/". Here is how different types need to be r
 {name}[Object] or {name}[6] e.g. quoteSummary[Object]
 
 
-**JSONArray  : **
+**JSONArray  :**
 
 usage type-1 : {name}[Array] or {name}[4] e.g. result[Array]
 
@@ -35,12 +35,12 @@ The value is expected to be unique. If the value has duplicate values, it picks 
 {name}[Array][{name}={value}] or {name}[4][{name}={value}] e.g. data[Array][id=131272076894593_1420960724592382]
 
 
-**String     : **
+**String     :**
 
 {name}[String] or {name}[2] e.g. fmt[String]
 
 
-**Integer    : **
+**Integer    :**
 
 {name}[Integer] or {name}[1] e.g. raw[Integer]
 
@@ -93,6 +93,6 @@ http://www.fanffair.com/json?fetchsize=10&before=1490799314000&type=HOME_PAGE
 
 /data[Array][id=131272076894593_1420960724592382]/likes[Object]/summary[Object]/total_count[String]
 
-# Output of the above Test cases
+##Output of the above Test cases
 
 https://github.com/satyapaul/jpath/blob/master/output.txt
